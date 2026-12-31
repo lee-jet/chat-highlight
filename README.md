@@ -19,7 +19,7 @@
   <a href="https://chat-highlight.com/"><img alt="Homepage" src="https://img.shields.io/badge/Website-chat--highlight.com-success"></a>
 </p>
 
-**[Download for Windows and Mac](https://chat-highlight.com/download?utm_source=github&utm_medium=readme&utm_campaign=retry3)** · [MCP setup](https://chat-highlight.com/docs.html#desktop-mcp) · [GitHub Releases](https://github.com/lee-jet/chat-highlight/releases/latest)
+**[Download for Windows and Mac](https://chat-highlight.com/download?utm_source=github&utm_medium=readme&utm_campaign=retry3)** · [MCP setup](https://chat-highlight.com/docs.html#desktop-mcp) · [Watch the 45-second Codex demo](https://youtu.be/ooMIaWJOQPM) · [GitHub Releases](https://github.com/lee-jet/chat-highlight/releases/latest)
 
 ### Why did we cap upload retries at three?
 

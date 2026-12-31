@@ -19,7 +19,7 @@
   <a href="https://chat-highlight.com/"><img alt="Homepage" src="https://img.shields.io/badge/Website-chat--highlight.com-success"></a>
 </p>
 
-**[下载 Windows 和 Mac 版](https://chat-highlight.com/download?utm_source=github&utm_medium=readme&utm_campaign=retry3)** · [MCP 设置](https://chat-highlight.com/docs.html#desktop-mcp) · [GitHub Releases](https://github.com/lee-jet/chat-highlight/releases/latest)
+**[下载 Windows 和 Mac 版](https://chat-highlight.com/download?utm_source=github&utm_medium=readme&utm_campaign=retry3)** · [MCP 设置](https://chat-highlight.com/docs.html#desktop-mcp) · [观看 45 秒 Codex 演示](https://youtu.be/ooMIaWJOQPM) · [GitHub Releases](https://github.com/lee-jet/chat-highlight/releases/latest)
 
 ### 为什么上传失败最多重试三次？
 
