@@ -5,11 +5,11 @@
 <h1 align="center">Chat Highlight</h1>
 
 <p align="center">
-  <strong>AI Chat Highlighter for ChatGPT, Claude, and Gemini</strong>
+  <strong>Save an AI answer. Use it in your next chat.</strong>
 </p>
 
 <p align="center">
-  Save useful AI answers as structured notes. Export to Markdown, HTML, TXT, or Notion.
+  Highlight in Chrome, organize on the web, and share selected desktop notes with Codex via local MCP.
 </p>
 
 <p align="center">
@@ -19,6 +19,22 @@
   <a href="https://chat-highlight.com/"><img alt="Homepage" src="https://img.shields.io/badge/Website-chat--highlight.com-success"></a>
 </p>
 
+**[Download for Windows and Mac](https://chat-highlight.com/download?utm_source=github&utm_medium=readme&utm_campaign=retry3)** · [MCP setup](https://chat-highlight.com/docs.html#desktop-mcp) · [GitHub Releases](https://github.com/lee-jet/chat-highlight/releases/latest)
+
+### Why did we cap upload retries at three?
+
+The code tells you the limit. Save the reason while it's still in the chat.
+
+1. Select “Retry failed uploads up to three times” in Codex. Save it to a desktop project page and add “More retries delayed the next file.”
+2. Open **AI sharing · MCP**, select just that excerpt, start sharing and connect Codex.
+3. In a new chat, ask “Search Chat Highlight for upload retries. Quote the limit and explain why we chose it.”
+
+The local MCP server gives read-only access to selected desktop excerpts. Your AI client may send retrieved text to its model provider. Use **Stop sharing** to prevent future reads.
+
+Your seven-day trial starts on your first desktop save. No card required. The Windows 10/11 x64 installer is unsigned. The Apple silicon Mac preview is not notarized. Intel Macs are unsupported.
+
+### Chrome extension
+
 Chat Highlight is a local-first Chrome extension for highlighting, structuring, and exporting conversations from **ChatGPT**, **Claude**, and **Gemini**. Capture prompts, answers, code snippets, notes, images, and tags, then export to **Markdown**, **HTML**, **TXT**, or directly to **Notion**.
 
 <div align="center">
@@ -27,7 +43,7 @@ Chat Highlight is a local-first Chrome extension for highlighting, structuring, 
 
 <br>
 
-## 🎥 Demo
+## 🎥 Chrome demo
 
 <div align="center">
 
@@ -129,7 +145,7 @@ By default, highlights, notes, tags, and page data are stored in your browser vi
 
 ---
 
-## 🚀 Install
+## 🚀 Install the Chrome extension
 
 1. Install Chat Highlight from the [Chrome Web Store](https://chromewebstore.google.com/detail/chat-highlight-auto-chatg/ffnhgclfemimnnbkbhebjbobiipgkgbk?utm_source=github&utm_medium=readme&utm_campaign=repo_launch).
 2. Open a ChatGPT, Claude, Gemini, or regular webpage.

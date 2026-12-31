@@ -5,11 +5,11 @@
 <h1 align="center">Chat Highlight</h1>
 
 <p align="center">
-  <strong>面向 ChatGPT、Claude、Gemini 的 AI 对话高亮工具</strong>
+  <strong>存下这次的 AI 回答，下次对话直接用。</strong>
 </p>
 
 <p align="center">
-  把有用的 AI 回答保存为结构化笔记，并导出到 Markdown、HTML、TXT 或 Notion。
+  在 Chrome 划词，在网页看板整理，通过本地 MCP 将选中的桌面笔记分享给 Codex。
 </p>
 
 <p align="center">
@@ -19,6 +19,22 @@
   <a href="https://chat-highlight.com/"><img alt="Homepage" src="https://img.shields.io/badge/Website-chat--highlight.com-success"></a>
 </p>
 
+**[下载 Windows 和 Mac 版](https://chat-highlight.com/download?utm_source=github&utm_medium=readme&utm_campaign=retry3)** · [MCP 设置](https://chat-highlight.com/docs.html#desktop-mcp) · [GitHub Releases](https://github.com/lee-jet/chat-highlight/releases/latest)
+
+### 为什么上传失败最多重试三次？
+
+代码里能查到次数，原因却可能只留在对话里。趁还记得，把它们一起保存。
+
+1. 在 Codex 选中“上传失败最多重试三次”，存到桌面项目页，批注写“继续重试会拖慢下一个文件”。
+2. 打开 **AI sharing · MCP**，只勾选这条摘录，开启共享并连接 Codex。
+3. 在新对话里问“用 Chat Highlight 找到上传重试的笔记，引用次数限制并解释原因。”
+
+本地 MCP 服务只允许读取选中的桌面摘录。AI 客户端可能把取回的内容发送给模型服务商。点击 **Stop sharing** 可停止后续读取。
+
+首次在桌面端保存摘录后开始 7 天试用，无需绑卡。Windows 10/11 x64 安装包未签名，Apple 芯片 Mac 预览版未经苹果公证，不支持 Intel Mac。
+
+### Chrome 扩展
+
 Chat Highlight 是一款本地优先的 Chrome 扩展，用于高亮、结构化和导出 **ChatGPT**、**Claude**、**Gemini** 对话。你可以保存 prompts、answers、代码块、笔记、图片和标签，并导出为 **Markdown**、**HTML**、**TXT**，或直接发送到 **Notion**。
 
 <div align="center">
@@ -27,7 +43,7 @@ Chat Highlight 是一款本地优先的 Chrome 扩展，用于高亮、结构化
 
 <br>
 
-## 🎥 演示视频
+## 🎥 Chrome 扩展演示
 
 <div align="center">
 
@@ -129,7 +145,7 @@ Chat Highlight 可以识别受支持 AI 聊天页面的结构，覆盖 **ChatGPT
 
 ---
 
-## 🚀 安装使用
+## 🚀 安装 Chrome 扩展
 
 1. 从 [Chrome Web Store](https://chromewebstore.google.com/detail/chat-highlight-auto-chatg/ffnhgclfemimnnbkbhebjbobiipgkgbk?utm_source=github&utm_medium=readme&utm_campaign=repo_launch) 安装 Chat Highlight。
 2. 打开 ChatGPT、Claude、Gemini 或任意网页。
